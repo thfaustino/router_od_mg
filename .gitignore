@@ -1,0 +1,14 @@
+*.py
+*.parquet
+*.csv
+
+# Shapefile and common sidecar files
+*.shp
+*.shx
+*.dbf
+*.prj
+*.cpg
+*.sbn
+*.sbx
+*.qix
+*.shp.xml
